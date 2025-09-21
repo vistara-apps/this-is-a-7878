@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(220 13% 96.5%);
+  --accent: hsl(220 89.9% 70.8%);
+  --primary: hsl(220 89.9% 70.8%);
+  --surface: hsl(0 0% 100%);
+  --text-primary: hsl(220 8.9% 19.2%);
+  --text-secondary: hsl(220 8.9% 39.2%);
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(220 8.9% 60%);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(220 8.9% 40%);
+}
